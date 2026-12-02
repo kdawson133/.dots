@@ -14,7 +14,7 @@
 CONFIG=$HOME/.config
 
 repos=(
-    "$HOME/.setup"
+    "$HOME/.dots"
 )
 
 echo ""
