@@ -21,6 +21,9 @@ alias cp='cp -i'
 alias mv='mv -i'
 alias rm='rm -i'
 
+# Python
+alias python='python3'
+
 # Git
 alias gst='git status'
 alias ga='git add'

@@ -7,7 +7,20 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
-	"session": {
+	"ssh_connections": [
+  {
+   "host": "europa",
+   "args": [],
+   "projects": [
+    {
+     "paths": [
+      "/home/ktdawson/docker-compose/glance"
+     ]
+    }
+   ]
+  }
+ ],
+ "session": {
   "trust_all_worktrees": true
  },
  "hard_tabs": true,
