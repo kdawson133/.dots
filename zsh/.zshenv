@@ -53,6 +53,9 @@ export TERMINFO="$XDG_DATA_HOME"/terminfo
 export TERMINFO_DIRS="$XDG_DATA_HOME"/terminfo:/usr/share/terminfo
 export STARSHIP_CONFIG="$HOME"/.config/starship/starship.toml
 
+# PYTHON
+export PYTHONWARNINGS="ignore:DSA is deprecated"
+
 # FZF
 export FZF_DEFAULT_OPS="--extended"
 export FZF_DEFAULT_COMMAND="fd --hidden --follow"
