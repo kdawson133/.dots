@@ -106,7 +106,7 @@ local settings: OmniWMSettings = {
             green = 1,
             red = 0.08458520228437894,
         },
-        enabled = true,
+        enabled = false,
         inactiveWindowDimming = {
             direction = "dark",
             enabled = true,
@@ -156,14 +156,14 @@ local settings: OmniWMSettings = {
         raiseOnMouseFocus = false,
     },
     gaps = {
-        fullscreenUsesOuterGaps = false,
+        fullscreenUsesOuterGaps = true,
         outer = {
-            bottom = 2,
-            left = 2,
-            right = 2,
-            top = 2,
+            bottom = 4,
+            left = 4,
+            right = 4,
+            top = 4,
         },
-        size = 16,
+        size = 8,
     },
     general = {
         animationSpeed = 1,
