@@ -99,7 +99,7 @@ local settings: OmniWMSettings = {
         tabRailPosition = "left",
     },
     borders = {
-        aboveWindows = false,
+        aboveWindows = true,
         color = {
             alpha = 1,
             blue = 0.979300037944676,
@@ -1383,7 +1383,7 @@ local settings: OmniWMSettings = {
         backgroundOpacity = 0.1,
         deduplicateAppIcons = false,
         edgeReveal = true,
-        enabled = true,
+        enabled = false,
         excludedBundleIDs = {},
         fullWidth = false,
         fullWidthIgnoresDock = false,
